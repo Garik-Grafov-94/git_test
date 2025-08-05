@@ -1,0 +1,2 @@
+This is test of git 
+Hi Everyone! It's me, Garik.
